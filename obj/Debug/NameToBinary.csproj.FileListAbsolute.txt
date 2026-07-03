@@ -1,0 +1,10 @@
+C:\Users\SH\source\repos\NameToBinary\bin\Debug\NameToBinary.exe.config
+C:\Users\SH\source\repos\NameToBinary\bin\Debug\NameToBinary.exe
+C:\Users\SH\source\repos\NameToBinary\bin\Debug\NameToBinary.pdb
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.csproj.AssemblyReference.cache
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.Form1.resources
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.Properties.Resources.resources
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.csproj.GenerateResource.cache
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.csproj.CoreCompileInputs.cache
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.exe
+C:\Users\SH\source\repos\NameToBinary\obj\Debug\NameToBinary.pdb
